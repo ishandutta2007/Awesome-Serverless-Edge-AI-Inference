@@ -40,7 +40,7 @@ The **Serverless Edge AI Inference** market is estimated at **$8.2B (2024)** gro
 
 ## 🔧 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description | Best For |
+| Project | ⭐ GitHub_Stars | Description | Best For |
 |---------|---------|-------------|----------|
 | [ollama/ollama](https://github.com/ollama/ollama) | [![Stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers) **189,842** | Local LLM runner with curated model library & OpenAI-compatible API | Local dev, small-scale deployment, lowest ops barrier |
 | [ggerganov/llama.cpp](https://github.com/ggerganov/llama.cpp) | [![Stars](https://img.shields.io/github/stars/ggerganov/llama.cpp?style=social&color=white)](https://github.com/ggerganov/llama.cpp/stargazers) **138,593** | C/C++ LLM inference with GGUF quantization; CPU/GPU optimized | Local/edge deployment; desktop & mobile LLM apps |
@@ -52,7 +52,7 @@ The **Serverless Edge AI Inference** market is estimated at **$8.2B (2024)** gro
 | [apache/tvm](https://github.com/apache/tvm) | [![Stars](https://img.shields.io/github/stars/apache/tvm?style=social&color=white)](https://github.com/apache/tvm/stargazers) **13,947** | End-to-end ML compiler stack; hardware acceleration | Model optimization & deployment across hardware |
 | [huggingface/text-generation-inference](https://github.com/huggingface/text-generation-inference) | [![Stars](https://img.shields.io/github/stars/huggingface/text-generation-inference?style=social&color=white)](https://github.com/huggingface/text-generation-inference/stargazers) **10,870** | Production-ready LLM inference server with OpenAI API | High-performance self-hosted LLM serving |
 
-> **Sorting:** By GitHub stars (descending). Star badges link to each repo's stargazers page. Star counts as of Dec 2026.
+> **Sorting:** By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. Stars_Counts as of Dec 2026.
 
 ### Additional Strong Open-Source Options
 
@@ -83,7 +83,7 @@ The **Serverless Edge AI Inference** market is estimated at **$8.2B (2024)** gro
 
 1. **Fork** the repo
 2. **Add/edit** entries in `README.md` (follow existing format)
-3. **Include:** name, link, 1–2 sentence description, SaaS vs open-source, pricing (if SaaS), stars (if OSS)
+3. **Include:** name, link, 1–2 sentence description, SaaS vs open-source, pricing (if SaaS), GitHub_Stars (if OSS)
 4. **Submit PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
